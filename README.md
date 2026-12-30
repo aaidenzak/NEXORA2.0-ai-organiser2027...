@@ -1,4 +1,4 @@
-# VELORA — Personal Intelligence System (AI Organiser)
+# Nexora— Personal Intelligence System (AI Organiser)
 
 VELORA is a local-first AI personal organiser built with **FastAPI**, **SQLite**, and vanilla **HTML/CSS/JavaScript**. Paste messy meeting notes, voice-note transcripts, or study/project brain dumps and VELORA turns them into a concise summary, key points, and structured action items (with owner and due date where stated), then keeps everything organised in one workspace with task filters, project grouping, commitment tracking, a daily focus planner, and Q&A over your past notes.
 
